@@ -1,5 +1,7 @@
 # hamagri
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24960510.svg)](https://doi.org/10.5281/zenodo.24960510)
+
 `hamagri` builds Fourier atlases for binary microlensing and searches them for
 candidate seeds. Its event pipeline turns those seeds into binary-lens
 solutions with direct VBMicrolensing: a battle-royale search, an LM polish,
@@ -42,6 +44,19 @@ The curated atlas (~72 GB) is prepared as a separate data release; public downlo
 [Coordinate frames](docs/coordinate-frames.md) · [Theory](docs/theory.md) ·
 [Map generation](docs/map-generation.md) ·
 [Distributed generation](docs/distributed-generation.md)
+
+## Citation
+
+If you use `hamagri`, please cite the archived release on Zenodo:
+[10.5281/zenodo.24960510](https://doi.org/10.5281/zenodo.24960510) (all versions;
+v0.2.0 is [10.5281/zenodo.24960511](https://doi.org/10.5281/zenodo.24960511)).
+See also [CITATION.cff](CITATION.cff).
+
+The 200-event Roman recovery test in the accompanying paper was run with the
+research version of the pipeline, which evaluates the LM Jacobian with lcbinint
+instead of finite differences. That code is archived, together with the inputs
+and outputs of the run, in a separate reproduction package:
+[10.5281/zenodo.24960583](https://doi.org/10.5281/zenodo.24960583).
 
 ## Acknowledgments
 
